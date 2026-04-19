@@ -1,3 +1,14 @@
+#🚀 Credit Risk ML Analysis with Decision-Oriented Evaluation
+
+A machine learning analysis project focused on predicting loan default risk while addressing class imbalance, model limitations, and business-driven decision thresholds.
+
+#🔥 Why This Project Stands Out
+- 🧠 Uses PRC-AUC instead of accuracy for imbalanced classification
+- 📊 Performs model behavior and failure analysis, not just training
+- ⚖️ Connects ML output to business decision-making (threshold tuning)
+- 🔍 Identifies data limitations as the main bottleneck, not model choice
+- 📉 Explains why ROC-AUC can be misleading in imbalanced datasets
+
 # Problem
 This project try to predict if the person has serious deliquency in 2 years or not.
 
